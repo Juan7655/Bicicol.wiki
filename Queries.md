@@ -1,5 +1,5 @@
 #Instrucciones.
-La idea es escribir acá las 10 queries. A quien se le ocurra una idea, la va poniendo. A medida que vean que haya la posibilidad y disponibilidad suficiente, pueden ir realizándolas. Para mantener la organización, lo mantendremos como una lista ordenada: *checkbox*, número y descripción de la consulta. A medida que se vayan haciendo, se les pone el *check* siguiendo la estructura:
+La idea es escribir acá las 10 queries. A quien se le ocurra una idea, la va poniendo. A medida que vean que haya la posibilidad y disponibilidad suficiente, pueden ir realizándolas. Para mantener la organización, lo mantendremos como una lista ordenada: __*checkbox*, número y descripción de la consulta__. A medida que se vayan haciendo, se les pone el *check* siguiendo la estructura:
 - [x] Chequeado
 - [ ] No completado
 
@@ -16,5 +16,3 @@ Gracias a todos.
 - [ ] 8. 
 - [ ] 9. 
 - [ ] 10. 
-- [x] this is a complete item
-- [ ] this is an incomplete item
