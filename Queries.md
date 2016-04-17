@@ -1,8 +1,11 @@
+#Instrucciones.
 La idea es escribir acá las 10 queries. A quien se le ocurra una idea, la va poniendo. A medida que vean que haya la posibilidad y disponibilidad suficiente, pueden ir realizándolas. Para mantener la organización, lo mantendremos como una lista ordenada: *checkbox*, número y descripción de la consulta. A medida que se vayan haciendo, se les pone el *check* siguiendo la estructura:
 - [x] Chequeado
 - [ ] No completado
+
 Gracias a todos.
 
+#Queries.
 - [ ] 1. Hacer la consulta de las ganancias de la empresa, teniendo en cuenta las compras y las ventas (ingresos y egresos).
 - [ ] 2. Consultar cuál es el tipo de bicicleta que más ganacias representa para la empresa en cada mes, independientemente del año (los cambios en las ventas dependiendo de la temporada).
 - [ ] 3. Del tipo de bicicleta más vendida de la empresa (de todos los tiempos), consultar cómo ha sido la variación en sus ventas (la medida pueden ser por cada año, o mes, dependiendo del rango de tiempo del que se tengan registros).
