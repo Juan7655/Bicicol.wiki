@@ -15,4 +15,4 @@ Gracias a todos.
 - [ ] **7.** 
 - [ ] **8.** 
 - [ ] **9.** 
-- [ ] **10.** Mostrar Los accesorios, componentes, bicicletas que ha comprado un cliente, la fecha de compara y el Empleado que lo atendio
+- [ ] **10.** Mostrar Los accesorios, componentes, bicicletas que ha comprado un cliente, la fecha de compra y el Empleado que lo atendio
