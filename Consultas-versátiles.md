@@ -8,8 +8,9 @@ Propongo este espacio para colocar queries que resultan útiles para la organiza
     `UPDATE tabla
 SET campo1=nuevodato1, campo2=nuevodato1, campo3=nuevodato1, ...
 WHERE condición;`
-- ALTER TABLE tabla
+- Modificar una tabla o alguna de sus columnas 
+´ALTER TABLE tabla
 ADD [COLUMN] col_name column_definition
 MODIFY [COLUMN] col_name column_definition
-DROP [COLUMN] col_name;
+DROP [COLUMN] col_name;´
 
