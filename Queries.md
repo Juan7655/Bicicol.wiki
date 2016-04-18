@@ -10,7 +10,7 @@ Gracias a todos.
 - [ ] **2.** Consultar cuál es el tipo de bicicleta que más ganacias representa para la empresa en cada mes, independientemente del año (los cambios en las ventas dependiendo de la temporada).
 - [ ] **3.** Del tipo de bicicleta más vendida de la empresa (de todos los tiempos), consultar cómo ha sido la variación en sus ventas (la medida pueden ser por cada año, o mes, dependiendo del rango de tiempo del que se tengan registros).
 - [ ] **4.** Basados en la consulta #1 realizar una consulta que permita ver el proovedor que da los mejores precios, relacionados a la ganancia de los mismos
-- [ ] **5.** Realizar una consulta que muestre la referencia de bicicleta, tipos de bicicleta, referencia de componente y tipo de componente, para ver qué bicicletas tienen qué componentes
+- [ ] **5.** Realizar una consulta que muestre la referencia de bicicleta, tipos de bicicleta, referencia de componente tipo de componente y marca de componente, para ver características de cada bicicleta.
 - [ ] **6.** 
 - [ ] **7.** 
 - [ ] **8.** 
