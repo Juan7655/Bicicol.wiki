@@ -13,6 +13,6 @@ Gracias a todos.
 - [x] **5.** Realizar una consulta que muestre la referencia de bicicleta, tipos de bicicleta, referencia de componente tipo de componente y marca de componente, para ver características de cada bicicleta.
 - [ ] **6.** 
 - [ ] **7.** 
-- [ ] **8.** 
+- [x] **8.** Mostrar la cantidad de bicicletas, componentes y accesorios correspondientes a la marca y el porcentaje correspondiente de esta con respecto al total de productos
 - [x] **9.** Realizar una consulta que muestre los accesorios que no se han vendido
 - [x] **10.** Realizar una consulta de los accesorios, componentes y bicicletas que ha comprado un cliente, la fecha de compra y el Empleado que lo atendio
