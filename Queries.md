@@ -14,5 +14,5 @@ Gracias a todos.
 - [ ] **6.** 
 - [ ] **7.** 
 - [ ] **8.** 
-- [x] **9.** Mostrar los accesorios que no se han vendido
-- [x] **10.** Mostrar Los accesorios, componentes, bicicletas que ha comprado un cliente, la fecha de compra y el Empleado que lo atendio
+- [x] **9.** Realizar una consulta que muestre los accesorios que no se han vendido
+- [x] **10.** Realizar una consulta de los accesorios, componentes y bicicletas que ha comprado un cliente, la fecha de compra y el Empleado que lo atendio
