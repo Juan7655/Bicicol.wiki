@@ -8,7 +8,7 @@ Gracias a todos.
 #Queries.
 - [x] **1.** Hacer la consulta de las ganancias de la empresa, teniendo en cuenta las compras y las ventas (ingresos y egresos).
 - [x] **2.** Consultar cuál es el tipo de bicicleta que más ganacias representa para la empresa en cada mes, independientemente del año (los cambios en las ventas dependiendo de la temporada).
-- [ ] **3.** Del tipo de bicicleta más vendida de la empresa (de todos los tiempos), consultar cómo ha sido la variación en sus ventas (la medida pueden ser por cada año, o mes, dependiendo del rango de tiempo del que se tengan registros).
+- [x] **3.** Del tipo de bicicleta más vendida de la empresa (de todos los tiempos), consultar cómo ha sido la variación en sus ventas (la medida pueden ser por cada año, o mes, dependiendo del rango de tiempo del que se tengan registros).
 - [x] **4.** Mostrar la cantidad de ventas que ha realizado cada empleado, además del valor total de sus ventas.
 - [x] **5.** Realizar una consulta que muestre la referencia de bicicleta, tipos de bicicleta, referencia de componente tipo de componente y marca de componente, para ver características de cada bicicleta.
 - [x] **6.** Mostrar el cliente preferencial, esto es, el cliente que más ha comprado, junto con el monto de sus compras totales
