@@ -15,8 +15,9 @@ Los temas están organizados de la siguiente manera:
  * Certificados SSL
  * Configuración del Servidor
 
-El archivo lo pueden encontrar en el siguiente enlace:
+***
 
-[MySQL y Google Cloud](https://unisabanaedu-my.sharepoint.com/personal/juanrocu_unisabana_edu_co/_layouts/15/guestaccess.aspx?guestaccesstoken=uVm6qSWe6IAfyxC6RxiFbmUt8RUYbcVj0FCf8FfiVNg%3d&docid=0fdcde56b0c984ea3a24d35813bcc0f29)
+Los archivos (Presentación y Cettificados) los pueden encontrar en los siguientes enlaces:
 
-[Certificados SSL](https://app.box.com/s/6dim0xk9af1ck41e3nxy11r3xjclfqdt)
+* [MySQL y Google Cloud](https://unisabanaedu-my.sharepoint.com/personal/juanrocu_unisabana_edu_co/_layouts/15/guestaccess.aspx?guestaccesstoken=uVm6qSWe6IAfyxC6RxiFbmUt8RUYbcVj0FCf8FfiVNg%3d&docid=0fdcde56b0c984ea3a24d35813bcc0f29)
+* [Certificados SSL](https://app.box.com/s/6dim0xk9af1ck41e3nxy11r3xjclfqdt)
