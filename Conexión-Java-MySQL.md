@@ -5,7 +5,7 @@ Los temas están organizados de la siguiente manera:
 **1. Conexión Java-MySQL** 
  * JAR
  * Configuración de la Clase Database.java  
- * Utiliación de la Clase
+ * Utilización de la Clase
 
 **2. Configuración de GCloud**
  * Configuraciones y espeficicaciones
